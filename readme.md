@@ -5,4 +5,4 @@
 - [Safe Motor](https://github.com/yyjin0822/KDT-Motor-Project) : <br> 안전 기동 및 비상정지 기능을 갖춘 DC 모터 제어 시스템
 
 ### 📚 실습 기록
-- [coding-test](https://github.com/yyjin0822/coding-test) : 백준 문제 풀이 저장소
+- [coding-test](https://github.com/yyjin0822/coding-test) : <br> 백준 문제 풀이 저장소
