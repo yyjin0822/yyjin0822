@@ -1,5 +1,8 @@
-# 안녕하세요 👋
-윤유진입니다.
+## 👋 안녕하세요, 온디바이스 AI·임베디드 SW 개발자를 준비하는 유진 입니다
 
-## 📁 프로젝트
+### 🧠 프로젝트
+| 프로젝트 | 내용 | 기술 |
 - [KDT-Motor-Project](https://github.com/yyjin0822/KDT-Motor-Project) : 모터 프로젝트
+- 
+### 📚 실습 기록
+- [coding-test](https://github.com/yyjin0822/coding-test) : 백준 문제 풀이 저장소
